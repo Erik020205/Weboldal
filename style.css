@@ -1,38 +1,36 @@
-/* Egyszerű CSS */
+/* Egyszeru, 9. osztalyos szintu CSS */
 
 body {
     margin: 0;
-    background: #eeeeee;
-    color: #222222;
     font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    color: #222222;
     line-height: 1.6;
 }
 
 header {
-    padding: 40px 5%;
-    background: #222222;
+    background-color: #222222;
     color: white;
-    border-bottom: 4px solid #e10600;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 5px solid #e10600;
 }
 
-header p {
-    max-width: 800px;
+header h1 {
+    font-size: 36px;
+    margin: 10px;
 }
 
 nav {
-    padding: 12px 5%;
-    background: #333333;
-}
-
-nav div {
-    display: flex;
-    gap: 18px;
-    flex-wrap: wrap;
+    background-color: #333333;
+    padding: 12px;
+    text-align: center;
 }
 
 nav a {
     color: white;
     text-decoration: none;
+    margin: 8px;
 }
 
 nav a:hover {
@@ -45,111 +43,29 @@ main {
     padding: 20px;
 }
 
-section {
-    margin: 35px 0;
-}
-
-h1 {
-    font-size: 42px;
+section, article {
+    background-color: white;
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
 }
 
 h2 {
     color: #e10600;
 }
 
-article,
-main > section > div,
-.stat {
-    margin: 15px 0;
-    padding: 18px;
-    background: white;
-    border: 1px solid #cccccc;
-    border-radius: 6px;
+h3 {
+    color: #333333;
 }
 
-article h3 {
-    margin-top: 5px;
-}
-
-.year {
-    color: #e10600;
-    font-weight: bold;
-}
-
-ul {
-    padding-left: 25px;
-}
-
-li {
-    margin: 6px 0;
-}
-
-.grid {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-.grid > div {
-    flex: 1;
-    min-width: 180px;
-}
-
-table {
+img {
     width: 100%;
-    border-collapse: collapse;
-    background: white;
-}
-
-th,
-td {
-    padding: 10px;
-    border: 1px solid #cccccc;
-    text-align: left;
-}
-
-th {
-    background: #333333;
-    color: white;
-}
-
-footer {
-    padding: 25px;
-    background: #222222;
-    color: white;
-    text-align: center;
-}
-
-@media (max-width: 600px) {
-    h1 {
-        font-size: 32px;
-    }
-
-    main {
-        padding: 12px;
-    }
-}
-
-
-figure {
-    margin: 18px 0;
-}
-
-figure img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 6px;
-}
-
-figcaption {
-    margin-top: 5px;
-    color: #555555;
-    font-size: 13px;
-}
-
-.hero-kep {
     max-width: 850px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 5px;
 }
 
 .kepek {
@@ -160,14 +76,71 @@ figcaption {
 
 .kepek figure {
     flex: 1;
-    min-width: 240px;
+    min-width: 230px;
+    margin: 5px;
 }
 
 .kepek img {
-    height: 220px;
+    height: 190px;
     object-fit: cover;
 }
 
-header figcaption {
-    color: #eeeeee;
+figcaption {
+    font-size: 13px;
+    color: #555555;
+    text-align: center;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin: 6px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #bbbbbb;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #333333;
+    color: white;
+}
+
+footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.kep-alairas {
+    font-size: 13px;
+    color: #666666;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    main {
+        padding: 10px;
+    }
 }
